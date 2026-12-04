@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.33" height="38" viewBox="0 0 206.33 38">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Path_81" data-name="Path 81" d="M135.274-641.354a3.64,3.64,0,0,1-3.573,3.706H91.575A3.642,3.642,0,0,1,88-641.354v-26.354a3.641,3.641,0,0,1,3.575-3.706H131.7a3.64,3.64,0,0,1,3.573,3.706v26.354" transform="translate(-88 671.414)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_80" data-name="Path 80" d="M0,14.957H375V-812H0Z" transform="translate(0 812)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Path_84" data-name="Path 84" d="M125.084-644.125a1.491,1.491,0,0,1-1.477,1.5h-6.695a1.49,1.49,0,0,1-1.478-1.5v-14.791a1.491,1.491,0,0,1,1.478-1.5h6.695a1.492,1.492,0,0,1,1.477,1.5v14.791" transform="translate(-115.434 660.418)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Path_83" data-name="Path 83" d="M0,0H375V-812H0Z" transform="translate(0 812)" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path id="Path_87" data-name="Path 87" d="M120.261-650.673a2.51,2.51,0,0,1-2.488,2.53H102.654a2.509,2.509,0,0,1-2.485-2.53v-22.445a2.508,2.508,0,0,1,2.485-2.531h15.119a2.509,2.509,0,0,1,2.488,2.531v22.445" transform="translate(-100.169 675.648)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-path-7">
+      <path id="Path_90" data-name="Path 90" d="M116.912-660.418a1.491,1.491,0,0,0-1.478,1.5v10.773h2.339a2.51,2.51,0,0,0,2.488-2.53v-9.745h-3.349" transform="translate(-115.434 660.418)" fill="none" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-Go_Read_Horizontal_-_Colorido">
+      <rect width="206.33" height="38"/>
+    </clipPath>
+  </defs>
+  <g id="Go_Read_Horizontal_-_Colorido" data-name="Go Read Horizontal - Colorido" clip-path="url(#clip-Go_Read_Horizontal_-_Colorido)">
+    <g id="Logo_GoRead" data-name="Logo GoRead" transform="translate(-88 -129.352)">
+      <g id="Group_83" data-name="Group 83" transform="translate(88 132.586)" clip-path="url(#clip-path)">
+        <g id="Group_82" data-name="Group 82" transform="translate(-88 -143.175)" clip-path="url(#clip-path-2)">
+          <path id="Path_79" data-name="Path 79" d="M83-632.464h57.274v-43.95H83Z" transform="translate(0 814.497)" fill="#d71d5e"/>
+        </g>
+      </g>
+      <g id="Group_85" data-name="Group 85" transform="translate(115.434 144.192)" clip-path="url(#clip-path-3)">
+        <g id="Group_84" data-name="Group 84" transform="translate(-115.434 -151.582)" clip-path="url(#clip-path-4)">
+          <path id="Path_82" data-name="Path 82" d="M110.434-637.624h19.649v-27.795H110.434Z" transform="translate(0 812)" fill="#f0bd45"/>
+        </g>
+      </g>
+      <g id="Group_87" data-name="Group 87" transform="translate(100.169 128.352)" clip-path="url(#clip-path-5)">
+        <g id="Group_86" data-name="Group 86" transform="translate(-100.169 -136.352)" clip-path="url(#clip-path-4)">
+          <path id="Path_85" data-name="Path 85" d="M95.169-643.143h30.092v-37.505H95.169Z" transform="translate(0 812)" fill="#345292"/>
+        </g>
+      </g>
+      <g id="Group_89" data-name="Group 89" transform="translate(115.434 143.952)" clip-path="url(#clip-path-7)">
+        <g id="Group_88" data-name="Group 88" transform="translate(-115.434 -151.582)" clip-path="url(#clip-path-4)">
+          <path id="Path_88" data-name="Path 88" d="M110.434-643.143h14.827v-22.275H110.434Z" transform="translate(0 812)" fill="#424c42"/>
+        </g>
+      </g>
+      <g id="Group_2942" data-name="Group 2942" transform="translate(4275.463 1469.469)">
+        <path id="Já_tem_uma_conta_En" data-name="Já tem uma conta? En" d="M21.2-13.4a9.612,9.612,0,0,1-4.709,1.121A8.075,8.075,0,0,1,8-20.646c0-4.971,3.476-8.372,8.559-8.372a8.853,8.853,0,0,1,6.765,2.953l3.887-3.588c-2.542-2.953-6.354-4.522-10.951-4.522-8.335,0-14.39,5.644-14.39,13.53S7.927-7.116,16.149-7.116a18.054,18.054,0,0,0,10.577-3.326V-21.057H21.2ZM41.49-7.266c6.391,0,11.026-4.3,11.026-10.353S47.881-27.972,41.49-27.972s-11.063,4.3-11.063,10.353S35.1-7.266,41.49-7.266Zm0-4.784c-2.915,0-5.158-2.093-5.158-5.569s2.243-5.569,5.158-5.569,5.12,2.093,5.12,5.569S44.405-12.05,41.49-12.05Z" transform="translate(-4131 -1296.045)" fill="#345292"/>
+        <g id="Group_2941" data-name="Group 2941" transform="translate(-4072.728 -1331)">
+          <path id="Já_tem_uma_conta_En-2" data-name="Já tem uma conta? En" d="M94.636-38.883,88.1-48.04a8.028,8.028,0,0,0,6.13-8.185c0-5.532-3.962-8.821-10.54-8.821H74.3v26.163H76.21v-8.559h7.475a18.469,18.469,0,0,0,2.542-.187l6.242,8.746ZM76.21-49.124v-14.2h7.475c5.606,0,8.6,2.579,8.6,7.1,0,4.485-2.99,7.1-8.6,7.1Zm40.926.411c0-5.793-3.962-9.83-9.306-9.83s-9.344,4.111-9.344,9.9,4.149,9.9,10.054,9.9a9.338,9.338,0,0,0,7.363-3.177l-1.084-1.233a7.868,7.868,0,0,1-6.242,2.728,7.86,7.86,0,0,1-8.26-7.774H117.1C117.1-48.377,117.136-48.564,117.136-48.713ZM107.83-56.9a7.376,7.376,0,0,1,7.475,7.251h-14.95C100.654-53.908,103.681-56.9,107.83-56.9Zm21.117-1.645a11.9,11.9,0,0,0-7.811,2.766l.934,1.346A10.127,10.127,0,0,1,128.8-56.9c3.812,0,5.793,1.944,5.793,5.569v1.57H127.9c-5.419,0-7.288,2.5-7.288,5.457,0,3.326,2.654,5.569,7.027,5.569,3.4,0,5.793-1.383,7.027-3.625v3.476h1.794V-51.255C136.459-56.076,133.768-58.543,128.947-58.543ZM127.9-40.266c-3.439,0-5.419-1.57-5.419-4.111,0-2.243,1.42-3.924,5.457-3.924h6.653v3.663A6.687,6.687,0,0,1,127.9-40.266Zm31.769-26.35v12.745a8.746,8.746,0,0,0-7.961-4.672c-5.494,0-9.643,4.037-9.643,9.9,0,5.831,4.149,9.9,9.643,9.9a8.654,8.654,0,0,0,8-4.747v4.6h1.831V-66.616Zm-7.849,26.2c-4.485,0-7.849-3.326-7.849-8.223s3.364-8.223,7.849-8.223,7.849,3.326,7.849,8.223S156.306-40.416,151.821-40.416Z" transform="translate(-74.304 66.616)" fill="#ea1368"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
